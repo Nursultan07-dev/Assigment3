@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadProfile()">
+
+    <div class="container">
+        <h2>Profile</h2>
+        
+        <div class="avatar-section">
+            <img id="avatar-preview" src="" style="width: 100px; height: 100px; border-radius: 50%; border: 1px solid #ddd; object-fit: cover;">
+            <input type="file" id="avatar-input" accept="image/*">
+            <button onclick="uploadPhoto()">Upload Photo</button>
+        </div>
+
+        <div class="info-field" style="text-align: left; width: 100%; background: #f9f9fb; padding: 12px; border-radius: 6px; border: 1px solid #ddd; margin: 10px 0;">
+            <strong>Welcome,</strong> <span id="username">Loading...</span>
+        </div>
+        <div class="info-field" style="text-align: left; width: 100%; background: #f9f9fb; padding: 12px; border-radius: 6px; border: 1px solid #ddd; margin: 10px 0;">
+            <strong>Email:</strong> <span id="email">Loading...</span>
+        </div>
+
+        <button onclick="logout()" style="background: #e74c3c;">Logout</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
